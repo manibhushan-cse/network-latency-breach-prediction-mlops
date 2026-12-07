@@ -1,0 +1,33 @@
+{
+  "selected_model": "logistic_regression",
+  "selection_metric": "validation_macro_f1",
+  "data_versions": [
+    "V1",
+    "V2"
+  ],
+  "feature_columns": [
+    "concurrent_sessions",
+    "uplink_utilization",
+    "available_capacity",
+    "packet_loss",
+    "background_traffic",
+    "access_point_load",
+    "redundancy_available",
+    "exam_session"
+  ],
+  "model_features": [
+    "concurrent_sessions",
+    "uplink_utilization",
+    "available_capacity",
+    "packet_loss",
+    "background_traffic",
+    "access_point_load",
+    "redundancy_available",
+    "exam_session",
+    "sessions_per_capacity",
+    "traffic_pressure",
+    "loss_capacity_interaction",
+    "uplink_capacity_headroom"
+  ],
+  "frozen": true
+}
