@@ -141,3 +141,4 @@ Do not edit `artifacts/final_pipeline.joblib` after final evaluation; it is the 
 - V2 changes only the normalized draws specified in the experiment.
 - The feature engineering equations are deliberately separate from the label-generation risk equation.
 - The final test metrics are for the specified synthetic distribution; they do not establish real campus network performance. Real deployment needs measured telemetry and a defined latency threshold/15-minute aggregation protocol.
+"# network-latency-breach-prediction-mlops" 
